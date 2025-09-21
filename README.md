@@ -55,7 +55,7 @@ PRODIGY_ML_02/
 1. Clone this repository:
 
    bash
-   git clone https://github.com/your-username/PRODIGY_ML_02.git
+   git clone https://github.com/Rajkumargit61/PRODIGY_ML_02.git
    
 2. Navigate to the project folder:
 
@@ -95,4 +95,5 @@ PRODIGY_ML_02/
 ## 🙌 Acknowledgements
 
 * Dataset from Kaggle: Mall Customer Segmentation Data
+
 * Developed as part of *PRODIGY Internship (Machine Learning Track)*.
